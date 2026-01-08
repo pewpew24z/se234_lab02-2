@@ -154,3 +154,5 @@ Hotkey list:
 | Down      | ↓      |
 | Left      | ←      |
 | Right     | →      |
+
+Nina Burger 672115028
